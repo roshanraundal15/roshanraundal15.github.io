@@ -1,0 +1,7 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "scripts": { "build": "rm -rf app && esbuild src/main.js --bundle --splitting --format=esm --minify --outdir=app" },
+  "dependencies": { "three": "0.188.0" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}

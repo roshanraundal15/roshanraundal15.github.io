@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roshan Raundal, AI/ML engineer</title>
+<meta name="claude:search" content="Personal portfolio site of Roshan Raundal, an AI and ML engineer. It has a 3D hero with his photo inside a moving ring, project diagrams drawn as layered stacks, a tool filter over 18 projects, background and contact details. Clean, light and blue.">
+<meta name="description" content="Roshan Raundal builds AI agents, RAG pipelines and the backends that run them. Based in Thane, open to AI/ML and SDE roles.">
+<meta property="og:title" content="Roshan Raundal, AI/ML engineer">
+<meta property="og:description" content="AI agents, RAG pipelines and the backends that run them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://roshanraundal15.github.io/">
+<meta property="og:image" content="https://roshanraundal15.github.io/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e8edf3">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/hanken.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<header class="top">
+  <a class="mark" href="#top">Roshan Raundal</a>
+  <nav aria-label="Main"><a href="#work">Projects</a><a href="#stack">Tools</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+  <section class="hero" id="top">
+    <h1><span>Roshan</span> <span>Raundal</span></h1>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <img id="portrait" src="assets/roshan.webp" width="1102" height="1200" alt="Roshan Raundal in a dark green suit, smiling" fetchpriority="high">
+    <p class="lead">I build AI agents, RAG pipelines and the backends that run them.</p>
+    <div class="now">
+      <p>Senior AI Associate at Taxpert Professionals. Open to AI/ML and SDE roles in Mumbai, Thane, Pune or remote.</p>
+      <a class="button" href="#contact">Get in touch</a>
+    </div>
+  </section>
+
+  <section id="work" class="wrap">
+    <h2>Projects, layer by layer</h2>
+    <p class="intro">Each stack shows how the system is put together, from top to bottom.</p>
+    <div id="featured"></div>
+  </section>
+
+  <section id="stack" class="band"><div class="wrap">
+    <h2>Tools, and where I used them</h2>
+    <p class="intro">Pick a tool to see the projects behind it.</p>
+    <div id="tools"></div>
+    <div class="status"><p id="count" role="status"></p><button type="button" id="clear" hidden>Show all projects</button></div>
+    <ul id="list"></ul>
+  </div></section>
+
+  <section id="background" class="wrap back">
+    <h2>Background</h2>
+    <div class="cols">
+      <div>
+        <h3>Work</h3>
+        <dl>
+          <dt>Senior AI Associate, Taxpert Professionals</dt>
+          <dd class="when">September 2026 to now, Mumbai</dd>
+          <dd>I build multi-agent software for finance teams: financial statements from trial balances, GST reconciliation and notice replies, and n8n workflows that screen tenders for eligibility. It runs on AWS and Vertex AI.</dd>
+          <dt>AI Engineering Intern, CodSoft</dt>
+          <dd class="when">June to July 2025, virtual</dd>
+          <dd>Built a chatbot, a face detection app and a machine learning classifier.</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <dl><dt>B.E. Computer Science, 2026</dt><dd>A.P. Shah Institute of Technology, Thane</dd></dl>
+        <h3>Hackathons</h3>
+        <dl>
+          <dt>Runner Up, GDG Cloud Mumbai</dt><dd>Bazaar Bataye</dd>
+          <dt>Finalist, HackUp</dt><dd>Strix AI</dd>
+        </dl>
+        <h3>Certifications</h3>
+        <dl><dt>AWS Cloud Architecting</dt><dt>AWS Cloud Foundations</dt></dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact"><div class="wrap">
+    <h2>Hiring for AI or backend work? Write to me.</h2>
+    <a class="mail" href="mailto:rdraundal15@gmail.com">rdraundal15@gmail.com</a>
+    <div class="ways">
+      <button type="button" id="copy" class="button">Copy email</button>
+      <a class="link" href="https://www.linkedin.com/in/roshan-raundal-260a50269" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="link" href="https://github.com/roshanraundal15" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div></section>
+</main>
+<script type="module" src="app/main.js"></script>
+</body>
+</html>
