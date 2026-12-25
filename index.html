@@ -6,17 +6,17 @@
 <title>Roshan Raundal, AI/ML engineer</title>
 <meta name="description" content="Roshan Raundal builds AI agents, RAG pipelines and the backends that run them. Based in Thane, open to AI/ML and SDE roles.">
 <link rel="canonical" href="https://roshanraundal15.github.io/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Roshan Raundal","jobTitle":"AI/ML engineer","url":"https://roshanraundal15.github.io/","image":"https://roshanraundal15.github.io/assets/roshan-bw.webp","worksFor":{"@type":"Organization","name":"Taxpert Professionals"},"alumniOf":{"@type":"CollegeOrUniversity","name":"A.P. Shah Institute of Technology"},"address":{"@type":"PostalAddress","addressLocality":"Thane","addressRegion":"Maharashtra","addressCountry":"IN"},"sameAs":["https://github.com/roshanraundal15","https://www.linkedin.com/in/roshan-raundal-260a50269"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Roshan Raundal","jobTitle":"AI/ML engineer","url":"https://roshanraundal15.github.io/","image":"https://roshanraundal15.github.io/assets/roshan-bw-2.webp","worksFor":{"@type":"Organization","name":"Taxpert Professionals"},"alumniOf":{"@type":"CollegeOrUniversity","name":"A.P. Shah Institute of Technology"},"address":{"@type":"PostalAddress","addressLocality":"Thane","addressRegion":"Maharashtra","addressCountry":"IN"},"sameAs":["https://github.com/roshanraundal15","https://www.linkedin.com/in/roshan-raundal-260a50269"]}</script>
 <meta property="og:title" content="Roshan Raundal, AI/ML engineer">
 <meta property="og:description" content="AI agents, RAG pipelines and the backends that run them.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://roshanraundal15.github.io/">
-<meta property="og:image" content="https://roshanraundal15.github.io/assets/share-2.jpg">
+<meta property="og:image" content="https://roshanraundal15.github.io/assets/share-3.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#050506">
 <link rel="icon" href="assets/icon-2.svg" type="image/svg+xml">
 <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 <script>
 /* The opening runs once per visit, never for reduced motion or deep links */
 try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&!sessionStorage.seen)document.documentElement.classList.add('intro')}catch(e){}
@@ -26,7 +26,7 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
 <a class="skip" href="#work">Skip to projects</a>
 <header class="top" data-b="1">
   <a class="mark" href="#top"><b>RR</b><span>Roshan Raundal</span></a>
-  <nav aria-label="Main"><a href="#work">Projects</a><a href="#tools">Tools</a><a href="#background">Background</a></nav>
+  <nav aria-label="Main"><a href="#job">Work</a><a href="#work">Projects</a><a href="#tools">Tools</a><a href="#certificates" class="xl">Certificates</a><a href="#background" class="xl">Background</a></nav>
   <a class="cta" href="#contact">Contact</a>
 </header>
 
@@ -40,7 +40,7 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
       <p class="now" data-b="6">Senior AI Associate at Taxpert Professionals. Open to AI/ML and SDE roles in Mumbai, Thane, Pune or remote.</p>
       <div class="buttons" data-b="8"><a class="button" href="#contact">Get in touch</a><a class="button line" href="#work">See projects</a></div>
     </div>
-    <figure class="photo" data-b="5"><img src="assets/roshan-bw.webp" width="1102" height="1200" alt="Roshan Raundal in a suit, smiling" fetchpriority="high"></figure>
+    <figure class="photo" data-b="5"><img src="assets/roshan-bw-2.webp" width="1102" height="1200" alt="Roshan Raundal in a suit, smiling" fetchpriority="high"></figure>
     <div class="cards">
       <a class="card tilt" href="#gistly" data-b="7"><h2>Gistly</h2><p>Explains GitHub commits in plain language.</p><em>LangChain, FAISS and Redis</em></a>
       <a class="card tilt" href="#rag" data-b="9"><h2>Multi-Agent RAG</h2><p>Ask a database a question in plain English.</p><em>FastAPI and PostgreSQL</em></a>
@@ -49,21 +49,23 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
   </div>
 </section>
 
+<section id="job" class="wrap">
+  <h2 class="big">AI for finance teams</h2>
+  <p class="under">My current work at Taxpert Professionals, a finance firm in Mumbai. These systems do the slow parts of accounting and tax, and a person signs off.</p>
+  <ul class="jobs">
+    <li id="job-fs"><h3>Financial statements</h3><p>Turns a trial balance into a balance sheet, profit and loss, cash flow and notes in the Schedule III format, with working Excel formulas.</p><p class="tech">Python, multi-agent systems, Vertex AI, Streamlit</p><span class="state on">Live at the firm</span></li>
+    <li id="job-gst"><h3>GST reconciliation</h3><p>Matches a company’s books against its GSTR&#8209;9, 9C and 8A figures. If a number can’t be proven, it writes “not sure” and gives the reason.</p><p class="tech">Python, Streamlit, OCR, PostgreSQL</p><span class="state on">Live at the firm</span></li>
+    <li id="job-tender"><h3>Tender screening</h3><p>Reads tender alert emails, collects the details from each portal and scores whether the firm is eligible to bid.</p><p class="tech">n8n, Python, multi-agent systems</p><span class="state">Automation</span></li>
+    <li id="job-notice"><h3>GST notice replies</h3><p>Reads a notice and drafts a point-by-point reply in Word, citing only a checked legal library. A chartered accountant reviews every draft.</p><p class="tech">Python, Streamlit, local LLM</p><span class="state">In development</span></li>
+    <li id="job-itr"><h3>Income tax returns</h3><p>Pulls figures from a client’s documents and prepares the return file. AI only suggests a match, and an accountant approves each one.</p><p class="tech">Python, Streamlit, embeddings, PostgreSQL</p><span class="state">In development</span></li>
+    <li id="job-crm"><h3>Client CRM</h3><p>Keeps clients and leads in one place, sends campaigns in batches and tracks each email.</p><p class="tech">PostgreSQL, Amazon SES, AWS</p><span class="state">Rolling out</span></li>
+  </ul>
+</section>
+
 <section id="work" class="wrap">
   <h2 class="big">Selected projects</h2>
   <div class="work">
-    <article id="finance" class="tilt wide">
-      <div class="demo flow" aria-hidden="true">
-        <div><span>Trial balance</span><b>Financial statements</b></div>
-        <div><span>GST returns</span><b>Reconciliation</b></div>
-        <div><span>GST notice</span><b>Draft reply</b></div>
-        <div><span>Tender</span><b>Eligibility score</b></div>
-      </div>
-      <div class="copy"><h3>AI agents for finance teams</h3><p class="note">Current work at Taxpert Professionals</p>
-      <p>Several agents share the work inside one system. They prepare financial statements, reconcile GST returns, draft notice replies and screen tenders for eligibility.</p>
-      <p class="tech">Python, multi-agent systems, n8n, Vertex AI, AWS</p></div>
-    </article>
-    <article id="gistly" class="tilt">
+    <article id="gistly" class="tilt wide">
       <div class="demo diff" aria-hidden="true">
         <code><i>-</i> charge(card)</code><code class="add"><i>+</i> retry(charge, card, times=3)</code>
         <p>Payments now try again if the bank is slow to respond.</p>
@@ -96,7 +98,7 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
       <p>Forecasts what a crop will sell for in each district of Maharashtra, checks crop quality from a photo, and answers farmers’ questions in chat.</p>
       <p class="tech">Python, React, TypeScript, Prophet, Gemini API, Vertex AI, OpenCV, Streamlit</p></div>
     </article>
-    <article id="support" class="tilt wide">
+    <article id="support" class="tilt">
       <div class="demo ticket" aria-hidden="true">
         <p>Exports have failed since this morning and our report is due today.</p>
         <div><span>Priority</span><b>High</b></div><div><span>Product area</span><b>Exports</b></div><div><span>If the ticket is unclear</span><b>Send to a person</b></div>
@@ -127,15 +129,28 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
   <ul id="list"></ul>
 </section>
 
+<section id="certificates" class="wrap">
+  <h2 class="big">Certificates</h2>
+  <ul class="certs">
+    <li><a class="pic" href="assets/certs/aws-architecting.webp" target="_blank"><img src="assets/certs/aws-architecting.webp" width="1100" height="850" loading="lazy" alt="Certificate: AWS Academy Cloud Architecting, awarded to Roshan Raundal"></a><h3>AWS Academy Cloud Architecting</h3><p>60 hours, April 2025. <a class="link" href="https://www.credly.com/go/01eiOsEm" target="_blank" rel="noopener">Verify<span class="sr"> AWS Academy Cloud Architecting on Credly</span></a></p></li>
+    <li><a class="pic" href="assets/certs/aws-foundations.webp" target="_blank"><img src="assets/certs/aws-foundations.webp" width="1100" height="850" loading="lazy" alt="Certificate: AWS Academy Cloud Foundations, awarded to Roshan Raundal"></a><h3>AWS Academy Cloud Foundations</h3><p>20 hours, April 2025. <a class="link" href="https://www.credly.com/go/W9jq7lG1" target="_blank" rel="noopener">Verify<span class="sr"> AWS Academy Cloud Foundations on Credly</span></a></p></li>
+    <li><a class="pic" href="assets/certs/azure-essentials.webp" target="_blank"><img src="assets/certs/azure-essentials.webp" width="1100" height="850" loading="lazy" alt="Certificate: Microsoft Azure Essentials, awarded to Roshan Raundal"></a><h3>Microsoft Azure Essentials</h3><p>Microsoft and LinkedIn, August 2026.</p></li>
+    <li><a class="pic" href="assets/certs/aiml-assessment.webp" target="_blank"><img src="assets/certs/aiml-assessment.webp" width="1100" height="687" loading="lazy" alt="Certificate: AI–ML assessment, graded Excellent, awarded to Roshan Raundal"></a><h3>AI–ML assessment, graded Excellent</h3><p>Silicon Institute of Technology, July 2026.</p></li>
+    <li><a class="pic" href="assets/certs/text-mining.webp" target="_blank"><img src="assets/certs/text-mining.webp" width="1100" height="777" loading="lazy" alt="Certificate: Machine Learning for Text Mining, awarded to Roshan Raundal"></a><h3>Machine Learning for Text Mining</h3><p>VOIS and Vodafone Idea Foundation, September 2025.</p></li>
+    <li><a class="pic" href="assets/certs/celonis.webp" target="_blank"><img src="assets/certs/celonis.webp" width="1100" height="850" loading="lazy" alt="Certificate: Celonis Rising Star, Technical, awarded to Roshan Raundal"></a><h3>Celonis Rising Star, Technical</h3><p>Celonis Academy, September 2025. <a class="link" href="https://www.credly.com/badges/4f70d968-8807-48a5-9aff-8b4d0627c355" target="_blank" rel="noopener">Verify<span class="sr"> Celonis Rising Star, Technical on Credly</span></a></p></li>
+  </ul>
+  <p class="under">Also completed: 10-week virtual internships in Zero Trust cloud security (Zscaler), cloud networking (Juniper) and cybersecurity (Palo Alto Networks), through AICTE and EduSkills.</p>
+</section>
+
 <section id="background" class="wrap">
   <h2 class="big">Background</h2>
   <div class="cols">
     <div><h3>Work</h3>
       <dl><dt>Senior AI Associate, Taxpert Professionals</dt><dd class="when">September 2026 to now, Mumbai</dd>
-      <dd>I build multi-agent software for finance teams: financial statements from trial balances, GST reconciliation and notice replies, and n8n workflows that screen tenders. It runs on AWS and Vertex AI.</dd>
+      <dd>I build the firm’s in-house AI software for accounts, GST, income tax and tenders. <a class="link" href="#job">See the work</a></dd>
       <dt>AI Engineering Intern, CodSoft</dt><dd class="when">June to July 2025, virtual</dd><dd>Built a chatbot, a face detection app and a machine learning classifier.</dd></dl></div>
     <div><h3>Education</h3><dl><dt>B.E. Computer Science, 2026</dt><dd>A.P. Shah Institute of Technology, Thane</dd></dl></div>
-    <div><h3>Awards and certificates</h3><dl><dt>Runner Up, GDG Cloud Mumbai</dt><dd>Bazaar Bataye</dd><dt>Finalist, HackUp</dt><dd>Strix AI</dd><dt>AWS</dt><dd>Cloud Architecting, Cloud Foundations</dd></dl></div>
+    <div><h3>Awards</h3><dl><dt>Runner Up, GDG Cloud Mumbai</dt><dd>Bazaar Bataye</dd><dt>Finalist, HackUp</dt><dd>Strix AI</dd></dl></div>
   </div>
 </section>
 
@@ -147,6 +162,6 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
   <a class="button line" href="https://github.com/roshanraundal15" target="_blank" rel="noopener">GitHub</a></div>
 </div></section>
 </main>
-<script type="module" src="src/main.js?v=5"></script>
+<script type="module" src="src/main.js?v=7"></script>
 </body>
 </html>
