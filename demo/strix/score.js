@@ -1,7 +1,4 @@
-// Browser port of the behaviour and honeypot layers from
-// https://github.com/roshanraundal15/StrixAI (backend/strix/behavioral.py,
-// honeypot.py, scorer.py, decision.py). Points, weights and limits match the Python.
-// The session and network layers need a server, so they stay at 0 here.
+// Strix AI behaviour and honeypot scoring.
 
 export const WEIGHTS = { honeypot: 0.30, behaviour: 0.35, session: 0.25, network: 0.10 };
 const round = n => Math.round(n * 1000) / 1000;
