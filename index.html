@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#050506">
 <link rel="icon" href="assets/icon-2.svg" type="image/svg+xml">
 <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 <script>
 /* The opening runs once per visit, never for reduced motion or deep links */
 try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&!sessionStorage.seen)document.documentElement.classList.add('intro')}catch(e){}
@@ -40,9 +40,9 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
     </div>
     <figure class="photo" data-b="5"><img src="assets/roshan-bw.webp" width="1102" height="1200" alt="Roshan Raundal in a suit, smiling" fetchpriority="high"></figure>
     <div class="cards">
-      <a class="card tilt" href="#bazaar" data-b="7"><h2>Bazaar Bataye</h2><p>Crop price forecasts for farmers in Maharashtra.</p><em>Runner Up, GDG Cloud Mumbai</em></a>
-      <a class="card tilt" href="#strix" data-b="9"><h2>Strix AI</h2><p>Tells bots from people at the login page.</p><em>Finalist, HackUp</em></a>
-      <a class="card tilt" href="#rag" data-b="10"><h2>Multi-Agent RAG</h2><p>Ask a database a question in plain English.</p><em>FastAPI and PostgreSQL</em></a>
+      <a class="card tilt" href="#gistly" data-b="7"><h2>Gistly</h2><p>Explains GitHub commits in plain language.</p><em>LangChain, FAISS and Redis</em></a>
+      <a class="card tilt" href="#rag" data-b="9"><h2>Multi-Agent RAG</h2><p>Ask a database a question in plain English.</p><em>FastAPI and PostgreSQL</em></a>
+      <a class="card tilt" href="#bazaar" data-b="10"><h2>Bazaar Bataye</h2><p>Crop price forecasts for farmers in Maharashtra.</p><em>Runner Up, GDG Cloud Mumbai</em></a>
     </div>
   </div>
 </section>
@@ -50,26 +50,27 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
 <section id="work" class="wrap">
   <h2 class="big">Selected projects</h2>
   <div class="work">
-    <article id="bazaar" class="tilt wide">
-      <div class="demo chat" aria-hidden="true">
-        <p lang="mr">कांद्याचा भाव पुढच्या महिन्यात किती असेल?</p>
-        <p lang="hi">अगले महीने प्याज़ का भाव क्या रहेगा?</p>
-        <p>What will onions sell for next month?</p>
-        <svg viewBox="0 0 400 90" preserveAspectRatio="none"><path class="a" d="M0 62 40 54 80 66 120 44 160 50 200 36 240 40"/><path class="b" d="M240 40 280 30 320 34 360 18 400 12"/></svg>
+    <article id="finance" class="tilt wide">
+      <div class="demo flow" aria-hidden="true">
+        <div><span>Trial balance</span><b>Financial statements</b></div>
+        <div><span>GST returns</span><b>Reconciliation</b></div>
+        <div><span>GST notice</span><b>Draft reply</b></div>
+        <div><span>Tender</span><b>Eligibility score</b></div>
       </div>
-      <div class="copy"><h3>Bazaar Bataye</h3><p class="note">Runner Up, GDG Cloud Mumbai hackathon</p>
-      <p>Forecasts what a crop will sell for in each district of Maharashtra, checks crop quality from a photo, and answers farmers in Marathi, Hindi and English.</p>
-      <p class="tech">Python, React, TypeScript, Prophet, Gemini API, Vertex AI, OpenCV, Streamlit</p></div>
+      <div class="copy"><h3>AI agents for finance teams</h3><p class="note">Current work at Taxpert Professionals</p>
+      <p>Several agents share the work inside one system. They prepare financial statements, reconcile GST returns, draft notice replies and screen tenders for eligibility.</p>
+      <p class="tech">Python, multi-agent systems, n8n, Vertex AI, AWS</p></div>
     </article>
-    <article id="strix" class="tilt">
-      <div class="demo bars" aria-hidden="true">
-        <div><span>Behaviour</span><i style="--w:35"></i><b>35%</b></div><div><span>Honeypot</span><i style="--w:30"></i><b>30%</b></div><div><span>Session</span><i style="--w:25"></i><b>25%</b></div><div><span>Network</span><i style="--w:10"></i><b>10%</b></div>
-        <footer><span>Allow</span><span>Challenge</span><span class="hit">Block</span></footer>
+    <article id="gistly" class="tilt">
+      <div class="demo diff" aria-hidden="true">
+        <code><i>-</i> charge(card)</code><code class="add"><i>+</i> retry(charge, card, times=3)</code>
+        <p>Payments now try again if the bank is slow to respond.</p>
+        <footer><span class="hit">Low risk</span><span>Sample commit</span></footer>
       </div>
-      <div class="copy"><h3>Strix AI</h3><p class="note">Finalist, HackUp</p>
-      <p>Four independent checks score every login. The weighted total decides whether to allow it, challenge it or block it.</p>
-      <p class="tech">Python, Flask, React, MongoDB, scikit-learn, Isolation Forest</p>
-      <a class="link" href="https://github.com/roshanraundal15/StrixAI" target="_blank" rel="noopener">View code<span class="sr"> for Strix AI</span></a></div>
+      <div class="copy"><h3>Gistly</h3><p class="note">AI commit analysis with LangChain and RAG</p>
+      <p>Reads GitHub commits and explains them in plain language with a risk tag. Every LLM answer is checked against a schema before it is saved, and failed calls retry.</p>
+      <p class="tech">Python, LangChain, FastAPI, Gemini API, FAISS, Redis, PostgreSQL, Docker</p>
+      <p class="tech">Private code</p></div>
     </article>
     <article id="rag" class="tilt">
       <div class="demo sql" aria-hidden="true">
@@ -84,15 +85,35 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
       <p class="tech">Python, FastAPI, PostgreSQL, SQLAlchemy, Pydantic, scikit-learn, Groq</p>
       <a class="link" href="https://github.com/roshanraundal15/axs_assignment" target="_blank" rel="noopener">View code<span class="sr"> for Multi-Agent RAG</span></a></div>
     </article>
-    <article id="fintrack" class="tilt wide">
-      <div class="demo ledger" aria-hidden="true">
-        <div><span>Groceries</span><b>₹1,240</b></div><div><span>Metro card</span><b>₹300</b></div><div class="flag"><span>Electronics <em>Unusual</em></span><b>₹48,999</b></div><div><span>Electricity bill</span><b>₹1,870</b></div>
-        <footer>Sample transactions</footer>
+    <article id="bazaar" class="tilt wide">
+      <div class="demo chat" aria-hidden="true">
+        <p>What will onions sell for next month?</p>
+        <svg viewBox="0 0 400 90" preserveAspectRatio="none"><path class="a" d="M0 62 40 54 80 66 120 44 160 50 200 36 240 40"/><path class="b" d="M240 40 280 30 320 34 360 18 400 12"/></svg>
       </div>
-      <div class="copy"><h3>FinTrack</h3><p class="note">Built at Mumbai Hacks</p>
-      <p>Upload bank or UPI statements and see where the money goes. It sorts transactions, flags unusual spending, and has a chat coach for budget questions.</p>
-      <p class="tech">Python, React, TypeScript, Node.js, Express, scikit-learn, Isolation Forest, Groq, Pandas</p>
-      <a class="link" href="https://github.com/roshanraundal15/mumbai_hacks" target="_blank" rel="noopener">View code<span class="sr"> for FinTrack</span></a></div>
+      <div class="copy"><h3>Bazaar Bataye</h3><p class="note">Runner Up, GDG Cloud Mumbai hackathon</p>
+      <p>Forecasts what a crop will sell for in each district of Maharashtra, checks crop quality from a photo, and answers farmers’ questions in chat.</p>
+      <p class="tech">Python, React, TypeScript, Prophet, Gemini API, Vertex AI, OpenCV, Streamlit</p></div>
+    </article>
+    <article id="support" class="tilt wide">
+      <div class="demo ticket" aria-hidden="true">
+        <p>Exports have failed since this morning and our report is due today.</p>
+        <div><span>Priority</span><b>High</b></div><div><span>Product area</span><b>Exports</b></div><div><span>If the ticket is unclear</span><b>Send to a person</b></div>
+        <footer>Sample ticket</footer>
+      </div>
+      <div class="copy"><h3>AI Support Operations</h3><p class="note">LLM triage with its own evaluation suite</p>
+      <p>Sorts support tickets, finds the matching help article and briefs account health. Test cases score every version, and a malformed answer goes to human review.</p>
+      <p class="tech">Python, FastAPI, Pydantic, Groq, BM25, Streamlit</p>
+      <a class="link" href="https://github.com/roshanraundal15/ticket-triage-system" target="_blank" rel="noopener">View code<span class="sr"> for AI Support Operations</span></a></div>
+    </article>
+    <article id="strix" class="tilt">
+      <div class="demo bars" aria-hidden="true">
+        <div><span>Behaviour</span><i style="--w:35"></i><b>35%</b></div><div><span>Honeypot</span><i style="--w:30"></i><b>30%</b></div><div><span>Session</span><i style="--w:25"></i><b>25%</b></div><div><span>Network</span><i style="--w:10"></i><b>10%</b></div>
+        <footer><span>Allow</span><span>Challenge</span><span class="hit">Block</span></footer>
+      </div>
+      <div class="copy"><h3>Strix AI</h3><p class="note">Finalist, HackUp</p>
+      <p>Four independent checks score every login. The weighted total decides whether to allow it, challenge it or block it.</p>
+      <p class="tech">Python, Flask, React, MongoDB, scikit-learn, Isolation Forest</p>
+      <a class="link" href="https://github.com/roshanraundal15/StrixAI" target="_blank" rel="noopener">View code<span class="sr"> for Strix AI</span></a></div>
     </article>
   </div>
 </section>
@@ -124,6 +145,6 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
   <a class="button line" href="https://github.com/roshanraundal15" target="_blank" rel="noopener">GitHub</a></div>
 </div></section>
 </main>
-<script type="module" src="src/main.js?v=2"></script>
+<script type="module" src="src/main.js?v=5"></script>
 </body>
 </html>
