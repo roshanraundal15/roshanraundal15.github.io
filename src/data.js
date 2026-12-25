@@ -8,12 +8,9 @@ export const featured = [
 ];
 
 export const jobs = [
-  { id:'job-fs', name:'Financial statements', note:'Trial balance to Schedule III statements, at Taxpert', tech:['Python','Multi-agent systems','Vertex AI','Streamlit'] },
-  { id:'job-gst', name:'GST reconciliation', note:'Books against GSTR-9, 9C and 8A, at Taxpert', tech:['Python','Streamlit','PostgreSQL'] },
-  { id:'job-tender', name:'Tender screening', note:'Scores tenders for eligibility, at Taxpert', tech:['n8n','Python','Multi-agent systems'] },
-  { id:'job-notice', name:'GST notice replies', note:'Drafts replies for an accountant to review, at Taxpert', tech:['Python','Streamlit','Local LLM'] },
-  { id:'job-itr', name:'Income tax returns', note:'Prepares the return file from client documents, at Taxpert', tech:['Python','Streamlit','Embeddings','PostgreSQL'] },
-  { id:'job-crm', name:'Client CRM', note:'Clients, leads and tracked email campaigns, at Taxpert', tech:['PostgreSQL','Amazon SES','AWS'] }
+  { id:'job-fs', name:'Financial statements', note:'Trial balance to Schedule III statements', tech:['Python','Multi-agent systems','Vertex AI','Streamlit'] },
+  { id:'job-gst', name:'GST reconciliation', note:'Books against GSTR-9, 9C and 8A', tech:['Python','Streamlit','PostgreSQL'] },
+  { id:'job-tender', name:'Tender screening', note:'Scores tenders for eligibility', tech:['n8n','Python','Multi-agent systems'] }
 ];
 
 export const more = [
@@ -29,10 +26,10 @@ export const more = [
 ];
 
 export const groups = [
-  ['AI and machine learning',['LangChain','RAG','Multi-agent systems','LLM evaluation','FAISS','Gemini API','Groq','Vertex AI','PyTorch','scikit-learn','Isolation Forest','Prophet','SHAP','LIME','BM25','Local LLM','Embeddings']],
+  ['AI and machine learning',['LangChain','RAG','Multi-agent systems','LLM evaluation','FAISS','Gemini API','Groq','Vertex AI','PyTorch','scikit-learn','Isolation Forest','Prophet','SHAP','LIME','BM25']],
   ['Vision and speech',['OpenCV','YOLOv8','Tesseract OCR','Whisper','Speech recognition','Sentiment analysis']],
   ['Backend',['Python','FastAPI','Flask','Node.js','Express','Pydantic','SQLAlchemy','WebSockets','Pandas']],
   ['Data',['PostgreSQL','MySQL','MongoDB','Redis']],
-  ['Cloud and infrastructure',['AWS','Amazon SES','Docker','Kubernetes','Prometheus','Grafana','n8n']],
+  ['Cloud and infrastructure',['Docker','Kubernetes','Prometheus','Grafana','n8n']],
   ['Frontend and web3',['TypeScript','JavaScript','React','Tailwind CSS','Streamlit','Solidity','Ethereum','IPFS']]
 ];
