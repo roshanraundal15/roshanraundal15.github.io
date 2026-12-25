@@ -1,10 +1,10 @@
-import { featured, more, groups } from './data.js?v=5';
+import { featured, jobs, more, groups } from './data.js?v=7';
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], root = document.documentElement;
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 root.classList.add('js');
 
 /* Tools filter the project list */
-const all = [...featured.map(p => ({ ...p, text:p.note, href:'#'+p.id })), ...more];
+const all = [...[...jobs, ...featured].map(p => ({ ...p, text:p.note, href:'#'+p.id })), ...more];
 $('#chips').innerHTML = groups.map(([g,t]) => `<div class="group"><h3>${g}</h3><div>${t.map(x => `<button type="button" aria-pressed="false">${x}</button>`).join('')}</div></div>`).join('');
 $('#list').innerHTML = all.map(p => {
   const act = p.link ? `<a class="link" href="${p.link}" target="_blank" rel="noopener">${p.tag==='PyPI'?'PyPI':'Code'}<span class="sr"> for ${p.name}</span></a>`
