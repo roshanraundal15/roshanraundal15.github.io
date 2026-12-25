@@ -1,4 +1,4 @@
-import { featured, jobs, more, groups } from './data.js?v=7';
+import { featured, jobs, more, groups } from './data.js?v=8';
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], root = document.documentElement;
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 root.classList.add('js');

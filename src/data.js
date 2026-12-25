@@ -1,12 +1,10 @@
-const gh = 'https://github.com/roshanraundal15/';
-
 // Main projects, in page order. The page text for these is in index.html.
 export const featured = [
   { id:'gistly', name:'Gistly', note:'AI commit analysis with LangChain and RAG', tech:['Python','LangChain','RAG','FastAPI','Gemini API','FAISS','Redis','PostgreSQL','Docker','Pydantic'] },
-  { id:'rag', name:'Multi-Agent RAG', note:'Ask a database in plain English', tech:['Python','Multi-agent systems','RAG','FastAPI','PostgreSQL','SQLAlchemy','Pydantic','scikit-learn','Groq'], link:gh+'axs_assignment' },
+  { id:'rag', name:'Multi-Agent RAG', note:'Ask a database in plain English', tech:['Python','Multi-agent systems','RAG','FastAPI','PostgreSQL','SQLAlchemy','Pydantic','scikit-learn','Groq'] },
   { id:'bazaar', name:'Bazaar Bataye', note:'Runner Up, GDG Cloud Mumbai hackathon', tech:['Python','TypeScript','React','Tailwind CSS','Streamlit','Prophet','Gemini API','Vertex AI','OpenCV'] },
-  { id:'support', name:'AI Support Operations', note:'LLM triage with its own evaluation suite', tech:['Python','LLM evaluation','FastAPI','Pydantic','Groq','Streamlit','BM25'], link:gh+'ticket-triage-system' },
-  { id:'strix', name:'Strix AI', note:'Finalist, HackUp', tech:['Python','JavaScript','Flask','React','MongoDB','scikit-learn','Isolation Forest'], link:gh+'StrixAI' }
+  { id:'support', name:'AI Support Operations', note:'LLM triage with its own evaluation suite', tech:['Python','LLM evaluation','FastAPI','Pydantic','Groq','Streamlit','BM25'] },
+  { id:'strix', name:'Strix AI', note:'Finalist, HackUp', tech:['Python','JavaScript','Flask','React','MongoDB','scikit-learn','Isolation Forest'] }
 ];
 
 export const jobs = [
@@ -19,14 +17,14 @@ export const jobs = [
 ];
 
 export const more = [
-  { name:'FinTrack', text:'Sorts bank and UPI transactions, flags unusual spending and answers budget questions.', tech:['Python','TypeScript','React','Node.js','Express','scikit-learn','Isolation Forest','Groq','Streamlit','Pandas'], link:gh+'mumbai_hacks' },
+  { name:'FinTrack', text:'Sorts bank and UPI transactions, flags unusual spending and answers budget questions.', tech:['Python','TypeScript','React','Node.js','Express','scikit-learn','Isolation Forest','Groq','Streamlit','Pandas'] },
   { name:'expliRL', text:'Team-built explainable AI library: SHAP, LIME and reinforcement-learning counterfactuals.', tech:['Python','PyTorch','SHAP','LIME','FastAPI','scikit-learn'], link:'https://pypi.org/project/explirl/', tag:'PyPI' },
-  { name:'MedScribe', text:'Transcribes a consultation live and fills in structured clinical fields.', tech:['Python','JavaScript','FastAPI','WebSockets','Whisper','Groq','Pydantic'], link:gh+'trrev' },
-  { name:'QA-BOT', text:'Reviews support calls: who spoke, what was said, and when the mood dropped.', tech:['Python','Speech recognition','Sentiment analysis'], tag:'Private code' },
-  { name:'HackNova', text:'Campus gate check that reads a QR code, a number plate and a face, in that order.', tech:['Python','YOLOv8','OpenCV','Tesseract OCR'], link:gh+'HackNova_ML' },
-  { name:'Legal affidavit agent', text:'Drafts an affidavit from case facts, then checks its own output for errors.', tech:['Python','LLM evaluation','Groq','Streamlit'], link:gh+'brainwonders_assignment' },
-  { name:'Insurance loss classifier', text:'Labels news as an insured loss only when the rules and the LLM agree. The rest goes to a person.', tech:['Python','Groq'], link:gh+'Roshan_Raundal_Exercise' },
-  { name:'Zero-Trust Auto-Scaling', text:'Containers that scale with load, with isolated services and live monitoring.', tech:['Docker','Kubernetes','Prometheus','Grafana'], tag:'Private code' },
+  { name:'MedScribe', text:'Transcribes a consultation live and fills in structured clinical fields.', tech:['Python','JavaScript','FastAPI','WebSockets','Whisper','Groq','Pydantic'] },
+  { name:'QA-BOT', text:'Reviews support calls: who spoke, what was said, and when the mood dropped.', tech:['Python','Speech recognition','Sentiment analysis'] },
+  { name:'HackNova', text:'Campus gate check that reads a QR code, a number plate and a face, in that order.', tech:['Python','YOLOv8','OpenCV','Tesseract OCR'] },
+  { name:'Legal affidavit agent', text:'Drafts an affidavit from case facts, then checks its own output for errors.', tech:['Python','LLM evaluation','Groq','Streamlit'] },
+  { name:'Insurance loss classifier', text:'Labels news as an insured loss only when the rules and the LLM agree. The rest goes to a person.', tech:['Python','Groq'] },
+  { name:'Zero-Trust Auto-Scaling', text:'Containers that scale with load, with isolated services and live monitoring.', tech:['Docker','Kubernetes','Prometheus','Grafana'] },
   { name:'IPFS-QuickVault', text:'Team project for file sharing, with each file’s fingerprint stored on Ethereum.', tech:['JavaScript','React','Node.js','Express','Solidity','Ethereum','IPFS','MySQL'] }
 ];
 
