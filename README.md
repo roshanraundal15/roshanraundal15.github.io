@@ -2,8 +2,9 @@
 
 Live at https://roshanraundal15.github.io
 
-- Project text, tools and links: `src/data.js`
-- Page text: `index.html`, styles: `style.css`
-- 3D hero: `src/scene.js` (Three.js)
+Plain HTML, CSS and JavaScript, with no build step.
 
-After editing anything in `src`, run `npm install` once, then `npm run build`.
+- Page text and main projects: `index.html`
+- Full project list and tools: `src/data.js`
+- Filter, card tilt and opening animation: `src/main.js`
+- Styles: `style.css`
