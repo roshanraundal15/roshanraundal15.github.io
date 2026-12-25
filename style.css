@@ -52,9 +52,9 @@ article h3{font-size:clamp(2rem,3vw,2.8rem);font-stretch:72%;font-weight:800;lin
 .jobs h3{font-size:clamp(1.7rem,2.3vw,2.15rem);font-stretch:72%;font-weight:800;line-height:1}.jobs .tech{margin:0}
 .state{justify-self:end;border:1px solid var(--line);padding:3px 10px;font-size:.95rem;white-space:nowrap}.state.on{background:var(--blue);border-color:var(--blue);font-weight:600}
 #certificates{padding-top:clamp(100px,13vw,190px)}
-.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(18px,2.4vw,34px);margin-top:clamp(36px,5vw,64px)}
+.certs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px clamp(18px,2.4vw,34px);margin-top:clamp(36px,5vw,64px)}
 .pic{display:grid;place-items:center;aspect-ratio:1.4;background:var(--panel);border:1px solid var(--line);overflow:hidden;transition:border-color .2s}.pic:hover{border-color:var(--blue)}.pic img{width:100%;height:100%;object-fit:contain;display:block}
-.certs h3{font-size:1.2rem;font-weight:650;line-height:1.3;margin-top:14px}.certs p{color:var(--soft)}.certs .link,dd .link{padding:0;margin:0 0 0 4px;color:#fff}
+.certs h3{font-size:1.12rem;font-weight:650;line-height:1.3;margin-top:14px}.certs p{color:var(--soft)}.certs .link,dd .link{padding:0;margin:0 0 0 4px;color:#fff}
 .chat{position:relative;background:var(--blue)}.chat p{align-self:flex-start;background:#fff;color:#0a0b10;padding:9px 15px;font-weight:550;z-index:1;line-height:1.4}.chat p:nth-child(2){margin-left:9%}.chat p:nth-child(3){margin-left:18%}
 .chat svg{position:absolute;inset:auto 0 0;width:100%;height:62%;fill:none;stroke:#fff;stroke-width:2.5;opacity:.55}.chat svg path{vector-effect:non-scaling-stroke}.chat .b{stroke-dasharray:5 6}
 .bars div{display:grid;grid-template-columns:90px 1fr 44px;gap:12px;align-items:center}.bars i{height:24px;width:calc(var(--w)*2.6%);background:var(--blue);transform-origin:0 50%;transition:scale .9s cubic-bezier(.2,.8,.2,1)}.bars b{text-align:right;font-weight:600}
