@@ -16,7 +16,7 @@
 <meta name="theme-color" content="#050506">
 <link rel="icon" href="assets/icon-2.svg" type="image/svg+xml">
 <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 <script>
 /* The opening runs once per visit, never for reduced motion or deep links */
 try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&!sessionStorage.seen)document.documentElement.classList.add('intro')}catch(e){}
@@ -68,18 +68,8 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
 </section>
 
 <section id="work" class="wrap">
-  <header class="row"><h2 class="big">Selected projects</h2><p class="under">Commit analysis, database questions, crop prices, support tickets and login security.</p></header>
+  <header class="row"><h2 class="big">Selected projects</h2><p class="under">Database questions, drone patrols, crop prices, support tickets and login security.</p></header>
   <div class="work">
-    <span class="at" id="gistly"></span><article>
-      <div class="demo diff" aria-hidden="true">
-        <code><i>-</i> charge(card)</code><code class="add"><i>+</i> retry(charge, card, times=3)</code>
-        <p>Payments now try again if the bank is slow to respond.</p>
-        <footer><span class="hit">Low risk</span><span>Sample commit</span></footer>
-      </div>
-      <div class="copy"><h3>Gistly</h3><p class="note">AI commit analysis with LangChain and RAG</p>
-      <p>Reads GitHub commits and explains them in plain language with a risk tag. Every LLM answer is checked against a schema before it is saved, and failed calls retry.</p>
-      <ul class="tags"><li>Python</li><li>LangChain</li><li>FastAPI</li><li>Gemini API</li><li>FAISS</li><li>Redis</li><li>PostgreSQL</li><li>Docker</li></ul></div>
-    </article>
     <span class="at" id="rag"></span><article>
       <div class="demo sql" aria-hidden="true">
         <p>What were total sales by region?</p>
@@ -91,6 +81,16 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
       <div class="copy"><h3>Multi-Agent RAG</h3><p class="note">Ask a database in plain English</p>
       <p>One agent finds the tables, one writes safe SQL, one runs it and one explains the result. If the database can’t answer, it searches documents.</p>
       <ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Pydantic</li><li>scikit-learn</li><li>Groq</li></ul></div>
+    </article>
+    <span class="at" id="drone"></span><article>
+      <div class="demo ticket" aria-hidden="true">
+        <p>Person in black hoodie loitering at Main Gate, 00:01</p>
+        <div><span>Severity</span><b>High</b></div><div><span>On scene</span><b>1 minute</b></div><div><span>Next step</span><b>Notify the guard</b></div>
+        <footer>Simulated patrol</footer>
+      </div>
+      <div class="copy"><h3>Drone Security Agent</h3><p class="note">Turns drone patrols into alerts and answers</p>
+      <p>Logs what a patrol drone sees, raises alerts from fixed rules, and answers questions about the day. Its 82 tests run on simulated frames, not real footage.</p>
+      <ul class="tags"><li>Python</li><li>LangChain</li><li>Gemini API</li><li>SQLite</li><li>OpenCV</li><li>Pydantic</li><li>Streamlit</li></ul></div>
     </article>
     <span class="at" id="bazaar"></span><article>
       <div class="demo chat" aria-hidden="true">
@@ -173,6 +173,6 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
 </div></section>
 </main>
 <dialog id="viewer" aria-labelledby="vt"><div><p id="vt"></p><button type="button" autofocus>Close</button></div><img alt=""></dialog>
-<script type="module" src="src/main.js?v=11"></script>
+<script type="module" src="src/main.js?v=12"></script>
 </body>
 </html>
