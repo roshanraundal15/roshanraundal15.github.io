@@ -16,7 +16,7 @@
 <meta name="theme-color" content="#050506">
 <link rel="icon" href="assets/icon-2.svg" type="image/svg+xml">
 <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 <script>
 /* The opening runs once per visit, never for reduced motion or deep links */
 try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&!sessionStorage.seen)document.documentElement.classList.add('intro')}catch(e){}
@@ -26,7 +26,7 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
 <a class="skip" href="#work">Skip to projects</a>
 <header class="top" data-b="1">
   <a class="mark" href="#top"><b>RR</b><span>Roshan Raundal</span></a>
-  <nav aria-label="Main"><a href="#job">Work</a><a href="#work">Projects</a><a href="#tools">Tools</a><a href="#certificates" class="xl">Certificates</a><a href="#background" class="xl">Background</a></nav>
+  <nav aria-label="Main"><a href="#job">Work</a><a href="#work">Projects</a><a href="#tools" class="xl">Tools</a><a href="#certificates">Certificates</a></nav>
   <a class="cta" href="#contact">Contact</a>
 </header>
 
@@ -37,32 +37,40 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
     <div class="intro-text">
       <p class="role" data-b="3">AI/ML engineer</p>
       <p class="lead" data-b="4">I build AI agents, RAG pipelines and the backends that run them.</p>
-      <p class="now" data-b="6">Senior AI Associate at a finance firm in Mumbai.</p>
-      <div class="buttons" data-b="8"><a class="button" href="#contact">Get in touch</a><a class="button line" href="#work">See projects</a></div>
+      <div class="buttons" data-b="6"><a class="button" href="#contact">Get in touch</a><a class="button line" href="#work">See projects</a></div>
     </div>
     <figure class="photo" data-b="5"><img src="assets/roshan-original.webp" width="1102" height="1162" alt="Roshan Raundal in a suit, smiling" fetchpriority="high"></figure>
-    <div class="cards">
-      <a class="card tilt" href="#gistly" data-b="7"><h2>Gistly</h2><p>Explains GitHub commits in plain language.</p><em>LangChain, FAISS and Redis</em></a>
-      <a class="card tilt" href="#rag" data-b="9"><h2>Multi-Agent RAG</h2><p>Ask a database a question in plain English.</p><em>FastAPI and PostgreSQL</em></a>
-      <a class="card tilt" href="#bazaar" data-b="10"><h2>Bazaar Bataye</h2><p>Crop price forecasts for farmers in Maharashtra.</p><em>Runner Up, GDG Cloud Mumbai</em></a>
-    </div>
+    <dl class="facts" data-b="7">
+      <div><dt>Now</dt><dd><a href="#job">Senior AI Associate at a finance firm in Mumbai</a></dd></div>
+      <div><dt>Award</dt><dd><a href="#certificates">Second place, national hackathon by GDG Cloud Mumbai</a></dd></div>
+      <div><dt>Degree</dt><dd><a href="#background">B.E. Computer Science, 2026</a></dd></div>
+      <div><dt>Try it</dt><dd><a href="demo/strix/">Can you pass as human? Play the Strix AI demo</a></dd></div>
+    </dl>
   </div>
 </section>
 
-<section id="job" class="wrap">
-  <h2 class="big">AI for finance teams</h2>
-  <p class="under">My current work at a finance firm in Mumbai. These systems do the slow parts of accounting and tax, and a person signs off.</p>
-  <ul class="jobs">
-    <li id="job-fs"><h3>Financial statements</h3><p>Turns a trial balance into a balance sheet, profit and loss, cash flow and notes in the Schedule III format, with working Excel formulas.</p><p class="tech">Python, multi-agent systems, Vertex AI, Streamlit</p><span class="state on">Live at the firm</span></li>
-    <li id="job-gst"><h3>GST reconciliation</h3><p>Matches a company’s books against its GSTR&#8209;9, 9C and 8A figures. If a number can’t be proven, it writes “not sure” and gives the reason.</p><p class="tech">Python, Streamlit, OCR, PostgreSQL</p><span class="state on">Live at the firm</span></li>
-    <li id="job-tender"><h3>Tender screening</h3><p>Reads tender alert emails, collects the details from each portal and scores whether the firm is eligible to bid.</p><p class="tech">n8n, Python, multi-agent systems</p><span class="state">Automation</span></li>
+<section id="job" class="wrap split">
+  <header><h2 class="big">Work</h2><p class="under">I build AI that does the slow parts of accounting and tax. A person signs off.</p></header>
+  <div class="roles">
+    <article class="post">
+      <h3>Senior AI Associate, finance firm</h3><p class="when">September 2026 to now, Mumbai</p>
+      <p>I build the firm’s in-house AI software for accounts, GST and tenders.</p>
+      <ul class="jobs">
+    <li id="job-fs"><div class="jh"><h4>Financial statements</h4><span class="state on">Live at the firm</span></div><p>Turns a trial balance into a balance sheet, profit and loss, cash flow and notes in the Schedule III format, with working Excel formulas.</p><ul class="tags"><li>Python</li><li>Multi-agent systems</li><li>Vertex AI</li><li>Streamlit</li></ul></li>
+    <li id="job-gst"><div class="jh"><h4>GST reconciliation</h4><span class="state on">Live at the firm</span></div><p>Matches a company’s books against its GSTR&#8209;9, 9C and 8A figures. If a number can’t be proven, it writes “not sure” and gives the reason.</p><ul class="tags"><li>Python</li><li>Streamlit</li><li>OCR</li><li>PostgreSQL</li></ul></li>
+    <li id="job-tender"><div class="jh"><h4>Tender screening</h4><span class="state">Automation</span></div><p>Reads tender alert emails, collects the details from each portal and scores whether the firm is eligible to bid.</p><ul class="tags"><li>n8n</li><li>Python</li><li>Multi-agent systems</li></ul></li>
   </ul>
+    </article>
+    <article class="post"><h3>AI/ML Intern, Sumerix Global</h3><p class="when">August to September 2026</p><p>Four-week AI/ML internship, with a letter of recommendation.</p></article>
+    <article class="post"><h3>AI Engineering Intern, CodSoft</h3><p class="when">June 2025, virtual</p><p>Built a chatbot, a face detection app and a machine learning classifier.</p></article>
+    <article class="post" id="background"><h3>B.E. Computer Science</h3><p class="when">Graduated 2026</p><p>A.P. Shah Institute of Technology, Thane</p></article>
+  </div>
 </section>
 
 <section id="work" class="wrap">
-  <h2 class="big">Selected projects</h2>
+  <header class="row"><h2 class="big">Selected projects</h2><p class="under">Commit analysis, database questions, crop prices, support tickets and login security.</p></header>
   <div class="work">
-    <article id="gistly" class="tilt wide">
+    <article id="gistly" class="tilt lead-card">
       <div class="demo diff" aria-hidden="true">
         <code><i>-</i> charge(card)</code><code class="add"><i>+</i> retry(charge, card, times=3)</code>
         <p>Payments now try again if the bank is slow to respond.</p>
@@ -70,7 +78,7 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
       </div>
       <div class="copy"><h3>Gistly</h3><p class="note">AI commit analysis with LangChain and RAG</p>
       <p>Reads GitHub commits and explains them in plain language with a risk tag. Every LLM answer is checked against a schema before it is saved, and failed calls retry.</p>
-      <p class="tech">Python, LangChain, FastAPI, Gemini API, FAISS, Redis, PostgreSQL, Docker</p></div>
+      <ul class="tags"><li>Python</li><li>LangChain</li><li>FastAPI</li><li>Gemini API</li><li>FAISS</li><li>Redis</li><li>PostgreSQL</li><li>Docker</li></ul></div>
     </article>
     <article id="rag" class="tilt">
       <div class="demo sql" aria-hidden="true">
@@ -82,16 +90,16 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
       </div>
       <div class="copy"><h3>Multi-Agent RAG</h3><p class="note">Ask a database in plain English</p>
       <p>One agent finds the tables, one writes safe SQL, one runs it and one explains the result. If the database can’t answer, it searches documents.</p>
-      <p class="tech">Python, FastAPI, PostgreSQL, SQLAlchemy, Pydantic, scikit-learn, Groq</p></div>
+      <ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Pydantic</li><li>scikit-learn</li><li>Groq</li></ul></div>
     </article>
-    <article id="bazaar" class="tilt wide">
+    <article id="bazaar" class="tilt">
       <div class="demo chat" aria-hidden="true">
         <p>What will onions sell for next month?</p>
         <svg viewBox="0 0 400 90" preserveAspectRatio="none"><path class="a" d="M0 62 40 54 80 66 120 44 160 50 200 36 240 40"/><path class="b" d="M240 40 280 30 320 34 360 18 400 12"/></svg>
       </div>
       <div class="copy"><h3>Bazaar Bataye</h3><p class="note">Runner Up, national-level hackathon by GDG Cloud Mumbai</p>
       <p>Forecasts what a crop will sell for in each district of Maharashtra, checks crop quality from a photo, and answers farmers’ questions in chat.</p>
-      <p class="tech">Python, React, TypeScript, Prophet, Gemini API, Vertex AI, OpenCV, Streamlit</p></div>
+      <ul class="tags"><li>Python</li><li>React</li><li>TypeScript</li><li>Prophet</li><li>Gemini API</li><li>Vertex AI</li><li>OpenCV</li><li>Streamlit</li></ul></div>
     </article>
     <article id="support" class="tilt">
       <div class="demo ticket" aria-hidden="true">
@@ -101,7 +109,7 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
       </div>
       <div class="copy"><h3>AI Support Operations</h3><p class="note">LLM triage with its own evaluation suite</p>
       <p>Sorts support tickets, finds the matching help article and briefs account health. Test cases score every version, and a malformed answer goes to human review.</p>
-      <p class="tech">Python, FastAPI, Pydantic, Groq, BM25, Streamlit</p></div>
+      <ul class="tags"><li>Python</li><li>FastAPI</li><li>Pydantic</li><li>Groq</li><li>BM25</li><li>Streamlit</li></ul></div>
     </article>
     <article id="strix" class="tilt">
       <div class="demo bars" aria-hidden="true">
@@ -110,60 +118,61 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
       </div>
       <div class="copy"><h3>Strix AI</h3><p class="note">Finalist, HackUp</p>
       <p>Four independent checks score every login. The weighted total decides whether to allow it, challenge it or block it.</p>
-      <p class="tech">Python, Flask, React, MongoDB, scikit-learn, Isolation Forest</p>
-      <p class="links"><a class="link" href="demo/strix/">Try the demo</a></p></div>
+      <ul class="tags"><li>Python</li><li>Flask</li><li>React</li><li>MongoDB</li><li>scikit-learn</li><li>Isolation Forest</li></ul>
+      <p class="links"><a class="button line" href="demo/strix/">Try the demo</a></p></div>
     </article>
   </div>
 </section>
 
-<section id="tools" class="wrap">
-  <h2 class="big">Pick a tool, see where I used it</h2>
-  <div id="chips"></div>
-  <div class="status"><p id="count" role="status"></p><button type="button" id="clear" hidden>Show all projects</button></div>
-  <ul id="list"></ul>
+<section id="tools" class="wrap split">
+  <header><h2 class="big">More projects, by tool</h2><p class="under">Pick a tool to see everything I built with it.</p>
+    <label class="pick"><span>Tool</span><select id="select"><option value="">Any tool</option></select></label>
+    <div id="chips"></div></header>
+  <div><div class="status"><p id="count" role="status"></p><button type="button" id="clear" hidden>Clear</button></div>
+  <ul id="list"></ul></div>
 </section>
 
 <section id="certificates" class="wrap">
-  <h2 class="big">Certificates</h2>
-  <ul class="certs">
-    <li class="first"><a class="pic" href="assets/certs/code-the-cloud.webp" target="_blank"><img src="assets/certs/code-the-cloud.webp" width="1065" height="820" loading="lazy" alt="Certificate: second place at Code The Cloud, CCD Edition Hackathon, awarded to Roshan Dattatray Raundal of team AI Uprising"></a><h3>Second place, Code The Cloud</h3><p>National-level 24-hour hackathon by GDG Cloud Mumbai, June 2025. Built Bazaar Bataye.</p></li>
-    <li><a class="pic" href="assets/certs/aws-architecting.webp" target="_blank"><img src="assets/certs/aws-architecting.webp" width="1100" height="850" loading="lazy" alt="Certificate: AWS Academy Cloud Architecting, awarded to Roshan Raundal"></a><h3>AWS Academy Cloud Architecting</h3><p>60 hours, April 2025. <a class="link" href="https://www.credly.com/go/01eiOsEm" target="_blank" rel="noopener">Verify<span class="sr"> AWS Academy Cloud Architecting on Credly</span></a></p></li>
-    <li><a class="pic" href="assets/certs/aws-foundations.webp" target="_blank"><img src="assets/certs/aws-foundations.webp" width="1100" height="850" loading="lazy" alt="Certificate: AWS Academy Cloud Foundations, awarded to Roshan Raundal"></a><h3>AWS Academy Cloud Foundations</h3><p>20 hours, April 2025. <a class="link" href="https://www.credly.com/go/W9jq7lG1" target="_blank" rel="noopener">Verify<span class="sr"> AWS Academy Cloud Foundations on Credly</span></a></p></li>
-    <li><a class="pic" href="assets/certs/azure-essentials.webp" target="_blank"><img src="assets/certs/azure-essentials.webp" width="1100" height="850" loading="lazy" alt="Certificate: Microsoft Azure Essentials, awarded to Roshan Raundal"></a><h3>Microsoft Azure Essentials</h3><p>Microsoft and LinkedIn, August 2026.</p></li>
-    <li><a class="pic" href="assets/certs/aiml-assessment.webp" target="_blank"><img src="assets/certs/aiml-assessment.webp" width="1100" height="687" loading="lazy" alt="Certificate: AI–ML assessment, graded Excellent, awarded to Roshan Raundal"></a><h3>AI–ML assessment, graded Excellent</h3><p>Silicon Institute of Technology, July 2026.</p></li>
-    <li><a class="pic" href="assets/certs/text-mining.webp" target="_blank"><img src="assets/certs/text-mining.webp" width="1100" height="777" loading="lazy" alt="Certificate: Machine Learning for Text Mining, awarded to Roshan Raundal"></a><h3>Machine Learning for Text Mining</h3><p>VOIS and Vodafone Idea Foundation, September 2025.</p></li>
-    <li><a class="pic" href="assets/certs/mlpython.webp" target="_blank"><img src="assets/certs/mlpython.webp" width="1100" height="777" loading="lazy" alt="Certificate: Machine Learning using Python, awarded to Roshan Raundal"></a><h3>Machine Learning using Python</h3><p>LetsUpgrade bootcamp, July 2024.</p></li>
-    <li><a class="pic" href="assets/certs/sumerix.webp" target="_blank"><img src="assets/certs/sumerix.webp" width="1100" height="778" loading="lazy" alt="Certificate: AI/ML internship at Sumerix Global, awarded to Roshan Raundal"></a><h3>AI/ML internship, Sumerix Global</h3><p>August to September 2026.</p></li>
-    <li><a class="pic" href="assets/certs/codsoft.webp" target="_blank"><img src="assets/certs/codsoft.webp" width="1040" height="732" loading="lazy" alt="Certificate: AI internship, CodSoft, awarded to Roshan Raundal"></a><h3>AI internship, CodSoft</h3><p>4 weeks, June 2025.</p></li>
-    <li><a class="pic" href="assets/certs/juniper.webp" target="_blank"><img src="assets/certs/juniper.webp" width="1100" height="850" loading="lazy" alt="Certificate: Juniper Cloud, Associate course, awarded to Roshan Raundal"></a><h3>Juniper Cloud, Associate course</h3><p>JNCIA-Cloud, April 2025.</p></li>
-    <li><a class="pic" href="assets/certs/mumbai.webp" target="_blank"><img src="assets/certs/mumbai.webp" width="1100" height="778" loading="lazy" alt="Certificate: MumbaiHacks 2025, awarded to Roshan Raundal"></a><h3>MumbaiHacks 2025</h3><p>Agentic AI hackathon, November 2025. Built FinTrack.</p></li>
-    <li><a class="pic" href="assets/certs/hackup.webp" target="_blank"><img src="assets/certs/hackup.webp" width="1100" height="778" loading="lazy" alt="Certificate: HackUp 2026, awarded to Roshan Raundal"></a><h3>HackUp 2026</h3><p>Hackathon by Hack The Core. Built Strix AI.</p></li>
-    <li><a class="pic" href="assets/certs/celonis.webp" target="_blank"><img src="assets/certs/celonis.webp" width="1100" height="850" loading="lazy" alt="Certificate: Celonis Rising Star, Technical, awarded to Roshan Raundal"></a><h3>Celonis Rising Star, Technical</h3><p>Celonis Academy, September 2025. <a class="link" href="https://www.credly.com/badges/4f70d968-8807-48a5-9aff-8b4d0627c355" target="_blank" rel="noopener">Verify<span class="sr"> Celonis Rising Star, Technical on Credly</span></a></p></li>
-  </ul>
-  <p class="under">Also completed: Get Data into Celonis (<a class="link" href="https://www.credly.com/badges/3df36b64-2cc3-473b-9114-eaaa4d281da9" target="_blank" rel="noopener">verify<span class="sr"> on Credly</span></a>), Deloitte Australia’s data analytics job simulation on Forage, and 10-week virtual internships in Zero Trust cloud security (Zscaler), cloud networking (Juniper) and cybersecurity (Palo Alto Networks), through AICTE and EduSkills.</p>
-</section>
-
-<section id="background" class="wrap">
-  <h2 class="big">Background</h2>
-  <div class="cols">
-    <div><h3>Work</h3>
-      <dl><dt>Senior AI Associate, finance firm</dt><dd class="when">September 2026 to now, Mumbai</dd>
-      <dd>I build the firm’s in-house AI software for accounts, GST and tenders. <a class="link" href="#job">See the work</a></dd>
-      <dt>AI/ML Intern, Sumerix Global</dt><dd class="when">August to September 2026</dd><dd>Four-week AI/ML internship, with a letter of recommendation.</dd>
-      <dt>AI Engineering Intern, CodSoft</dt><dd class="when">June 2025, virtual</dd><dd>Built a chatbot, a face detection app and a machine learning classifier.</dd></dl></div>
-    <div><h3>Education</h3><dl><dt>B.E. Computer Science, 2026</dt><dd>A.P. Shah Institute of Technology, Thane</dd></dl></div>
-    <div><h3>Awards</h3><dl><dt>Runner Up, Code The Cloud</dt><dd>National-level hackathon by GDG Cloud Mumbai, June 2025. Bazaar Bataye</dd><dt>Finalist, HackUp</dt><dd>Strix AI</dd></dl></div>
+  <div class="split">
+    <header><h2 class="big">Awards and certificates</h2><p class="under">Select any certificate to see it full size.</p></header>
+    <div class="award">
+      <a class="pic" href="assets/certs/code-the-cloud.webp" data-cert="Second place, Code The Cloud"><img src="assets/certs/code-the-cloud.webp" width="1065" height="820" loading="lazy" alt="Certificate: second place at Code The Cloud, CCD Edition Hackathon, awarded to Roshan Dattatray Raundal of team AI Uprising"></a>
+      <div><h3>Second place, Code The Cloud</h3><p>National-level 24-hour hackathon by GDG Cloud Mumbai, June 2025. My team built <a class="link" href="#bazaar">Bazaar Bataye</a>.</p>
+      <h3>Finalist, HackUp</h3><p>Hackathon by Hack The Core, 2026. Built <a class="link" href="#strix">Strix AI</a>.</p></div>
+    </div>
   </div>
+  <div class="certs">
+    <div><h3>Cloud</h3><ul>
+      <li><a class="thumb" href="assets/certs/aws-architecting.webp" data-cert="AWS Academy Cloud Architecting"><img src="assets/certs/aws-architecting.webp" width="1100" height="850" loading="lazy" alt=""><span class="sr">View certificate: AWS Academy Cloud Architecting</span></a><div><h4>AWS Academy Cloud Architecting</h4><p>60 hours, April 2025. <a class="link" href="https://www.credly.com/go/01eiOsEm" target="_blank" rel="noopener">Verify<span class="sr"> AWS Academy Cloud Architecting on Credly</span></a></p></div></li>
+      <li><a class="thumb" href="assets/certs/aws-foundations.webp" data-cert="AWS Academy Cloud Foundations"><img src="assets/certs/aws-foundations.webp" width="1100" height="850" loading="lazy" alt=""><span class="sr">View certificate: AWS Academy Cloud Foundations</span></a><div><h4>AWS Academy Cloud Foundations</h4><p>20 hours, April 2025. <a class="link" href="https://www.credly.com/go/W9jq7lG1" target="_blank" rel="noopener">Verify<span class="sr"> AWS Academy Cloud Foundations on Credly</span></a></p></div></li>
+      <li><a class="thumb" href="assets/certs/azure-essentials.webp" data-cert="Microsoft Azure Essentials"><img src="assets/certs/azure-essentials.webp" width="1100" height="850" loading="lazy" alt=""><span class="sr">View certificate: Microsoft Azure Essentials</span></a><div><h4>Microsoft Azure Essentials</h4><p>Microsoft and LinkedIn, August 2026.</p></div></li>
+      <li><a class="thumb" href="assets/certs/juniper.webp" data-cert="Juniper Cloud, Associate course"><img src="assets/certs/juniper.webp" width="1100" height="850" loading="lazy" alt=""><span class="sr">View certificate: Juniper Cloud, Associate course</span></a><div><h4>Juniper Cloud, Associate course</h4><p>JNCIA-Cloud, April 2025.</p></div></li>
+    </ul></div>
+    <div><h3>AI and data</h3><ul>
+      <li><a class="thumb" href="assets/certs/aiml-assessment.webp" data-cert="AI–ML assessment, graded Excellent"><img src="assets/certs/aiml-assessment.webp" width="1100" height="687" loading="lazy" alt=""><span class="sr">View certificate: AI–ML assessment, graded Excellent</span></a><div><h4>AI–ML assessment, graded Excellent</h4><p>Silicon Institute of Technology, July 2026.</p></div></li>
+      <li><a class="thumb" href="assets/certs/text-mining.webp" data-cert="Machine Learning for Text Mining"><img src="assets/certs/text-mining.webp" width="1100" height="777" loading="lazy" alt=""><span class="sr">View certificate: Machine Learning for Text Mining</span></a><div><h4>Machine Learning for Text Mining</h4><p>VOIS and Vodafone Idea Foundation, September 2025.</p></div></li>
+      <li><a class="thumb" href="assets/certs/mlpython.webp" data-cert="Machine Learning using Python"><img src="assets/certs/mlpython.webp" width="1100" height="777" loading="lazy" alt=""><span class="sr">View certificate: Machine Learning using Python</span></a><div><h4>Machine Learning using Python</h4><p>LetsUpgrade bootcamp, July 2024.</p></div></li>
+      <li><a class="thumb" href="assets/certs/celonis.webp" data-cert="Celonis Rising Star, Technical"><img src="assets/certs/celonis.webp" width="1100" height="850" loading="lazy" alt=""><span class="sr">View certificate: Celonis Rising Star, Technical</span></a><div><h4>Celonis Rising Star, Technical</h4><p>Celonis Academy, September 2025. <a class="link" href="https://www.credly.com/badges/4f70d968-8807-48a5-9aff-8b4d0627c355" target="_blank" rel="noopener">Verify<span class="sr"> Celonis Rising Star, Technical on Credly</span></a></p></div></li>
+    </ul></div>
+    <div><h3>Internships and hackathons</h3><ul>
+      <li><a class="thumb" href="assets/certs/sumerix.webp" data-cert="AI/ML internship, Sumerix Global"><img src="assets/certs/sumerix.webp" width="1100" height="778" loading="lazy" alt=""><span class="sr">View certificate: AI/ML internship, Sumerix Global</span></a><div><h4>AI/ML internship, Sumerix Global</h4><p>August to September 2026.</p></div></li>
+      <li><a class="thumb" href="assets/certs/codsoft.webp" data-cert="AI internship, CodSoft"><img src="assets/certs/codsoft.webp" width="1040" height="732" loading="lazy" alt=""><span class="sr">View certificate: AI internship, CodSoft</span></a><div><h4>AI internship, CodSoft</h4><p>4 weeks, June 2025.</p></div></li>
+      <li><a class="thumb" href="assets/certs/mumbai.webp" data-cert="MumbaiHacks 2025"><img src="assets/certs/mumbai.webp" width="1100" height="778" loading="lazy" alt=""><span class="sr">View certificate: MumbaiHacks 2025</span></a><div><h4>MumbaiHacks 2025</h4><p>Agentic AI hackathon, November 2025. Built FinTrack.</p></div></li>
+      <li><a class="thumb" href="assets/certs/hackup.webp" data-cert="HackUp 2026"><img src="assets/certs/hackup.webp" width="1100" height="778" loading="lazy" alt=""><span class="sr">View certificate: HackUp 2026</span></a><div><h4>HackUp 2026</h4><p>Hackathon by Hack The Core. Built Strix AI.</p></div></li>
+    </ul></div>
+  </div>
+  <p class="also">Also completed: Get Data into Celonis (<a class="link" href="https://www.credly.com/badges/3df36b64-2cc3-473b-9114-eaaa4d281da9" target="_blank" rel="noopener">verify<span class="sr"> on Credly</span></a>), Deloitte Australia’s data analytics job simulation on Forage, and 10-week virtual internships in Zero Trust cloud security (Zscaler), cloud networking (Juniper) and cybersecurity (Palo Alto Networks), through AICTE and EduSkills.</p>
 </section>
 
 <section id="contact"><div class="wrap">
   <h2 class="big">Hiring? Write to me.</h2>
-  <a class="mail" href="mailto:rdraundal15@gmail.com">rdraundal15@gmail.com</a>
+  <div><a class="mail" href="mailto:rdraundal15@gmail.com">rdraundal15@gmail.com</a>
   <div class="buttons"><button type="button" class="button" id="copy">Copy email</button>
   <a class="button line" href="https://www.linkedin.com/in/roshan-raundal-260a50269" target="_blank" rel="noopener">LinkedIn</a>
-  <a class="button line" href="https://github.com/roshanraundal15" target="_blank" rel="noopener">GitHub</a></div>
+  <a class="button line" href="https://github.com/roshanraundal15" target="_blank" rel="noopener">GitHub</a></div></div>
 </div></section>
 </main>
-<script type="module" src="src/main.js?v=9"></script>
+<dialog id="viewer" aria-labelledby="vt"><div><p id="vt"></p><button type="button" autofocus>Close</button></div><img alt=""></dialog>
+<script type="module" src="src/main.js?v=10"></script>
 </body>
 </html>
