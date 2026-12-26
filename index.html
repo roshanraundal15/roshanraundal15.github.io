@@ -16,7 +16,7 @@
 <meta name="theme-color" content="#050506">
 <link rel="icon" href="assets/icon-2.svg" type="image/svg+xml">
 <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 <script>
 /* The opening runs once per visit, never for reduced motion or deep links */
 try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&!sessionStorage.seen)document.documentElement.classList.add('intro')}catch(e){}
@@ -32,7 +32,7 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
 
 <main>
 <section class="hero" id="top">
-  <h1 data-b="2"><span aria-hidden="true">ROSHAN</span><span class="sr">Roshan Raundal</span></h1>
+  <h1 data-b="2"><span aria-hidden="true"><i>R</i><i>O</i><i>S</i><i>H</i><i>A</i><i>N</i></span><span class="sr">Roshan Raundal</span></h1>
   <div class="grid">
     <div class="intro-text">
       <p class="role" data-b="3">AI/ML engineer</p>
@@ -62,7 +62,7 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
   </ul>
     </article>
     <article class="post"><h3>AI/ML Intern, Sumerix Global</h3><p class="when">August to September 2026</p><p>Four-week AI/ML internship, with a letter of recommendation.</p></article>
-    <article class="post"><h3>AI Engineering Intern, CodSoft</h3><p class="when">June 2025, virtual</p><p>Built a chatbot, a face detection app and a machine learning classifier.</p></article>
+    <article class="post"><h3>AI Engineering Intern, CodSoft</h3><p class="when">June 2025, virtual</p><p>Built a chatbot, a face detection app and an unbeatable tic-tac-toe game.</p></article>
     <article class="post" id="background"><h3>B.E. Computer Science</h3><p class="when">Graduated 2026</p><p>A.P. Shah Institute of Technology, Thane</p></article>
   </div>
 </section>
@@ -70,7 +70,7 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
 <section id="work" class="wrap">
   <header class="row"><h2 class="big">Selected projects</h2><p class="under">Commit analysis, database questions, crop prices, support tickets and login security.</p></header>
   <div class="work">
-    <article id="gistly" class="tilt lead-card">
+    <span class="at" id="gistly"></span><article>
       <div class="demo diff" aria-hidden="true">
         <code><i>-</i> charge(card)</code><code class="add"><i>+</i> retry(charge, card, times=3)</code>
         <p>Payments now try again if the bank is slow to respond.</p>
@@ -80,7 +80,7 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
       <p>Reads GitHub commits and explains them in plain language with a risk tag. Every LLM answer is checked against a schema before it is saved, and failed calls retry.</p>
       <ul class="tags"><li>Python</li><li>LangChain</li><li>FastAPI</li><li>Gemini API</li><li>FAISS</li><li>Redis</li><li>PostgreSQL</li><li>Docker</li></ul></div>
     </article>
-    <article id="rag" class="tilt">
+    <span class="at" id="rag"></span><article>
       <div class="demo sql" aria-hidden="true">
         <p>What were total sales by region?</p>
         <pre><b>SELECT</b> region, <b>SUM</b>(amount)
@@ -92,16 +92,16 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
       <p>One agent finds the tables, one writes safe SQL, one runs it and one explains the result. If the database can’t answer, it searches documents.</p>
       <ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Pydantic</li><li>scikit-learn</li><li>Groq</li></ul></div>
     </article>
-    <article id="bazaar" class="tilt">
+    <span class="at" id="bazaar"></span><article>
       <div class="demo chat" aria-hidden="true">
         <p>What will onions sell for next month?</p>
         <svg viewBox="0 0 400 90" preserveAspectRatio="none"><path class="a" d="M0 62 40 54 80 66 120 44 160 50 200 36 240 40"/><path class="b" d="M240 40 280 30 320 34 360 18 400 12"/></svg>
       </div>
       <div class="copy"><h3>Bazaar Bataye</h3><p class="note">Runner Up, national-level hackathon by GDG Cloud Mumbai</p>
       <p>Forecasts what a crop will sell for in each district of Maharashtra, checks crop quality from a photo, and answers farmers’ questions in chat.</p>
-      <ul class="tags"><li>Python</li><li>React</li><li>TypeScript</li><li>Prophet</li><li>Gemini API</li><li>Vertex AI</li><li>OpenCV</li><li>Streamlit</li></ul></div>
+      <ul class="tags"><li>Python</li><li>React</li><li>TypeScript</li><li>Prophet</li><li>Gemini API</li><li>OpenCV</li><li>Streamlit</li></ul></div>
     </article>
-    <article id="support" class="tilt">
+    <span class="at" id="support"></span><article>
       <div class="demo ticket" aria-hidden="true">
         <p>Exports have failed since this morning and our report is due today.</p>
         <div><span>Priority</span><b>High</b></div><div><span>Product area</span><b>Exports</b></div><div><span>If the ticket is unclear</span><b>Send to a person</b></div>
@@ -111,7 +111,7 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
       <p>Sorts support tickets, finds the matching help article and briefs account health. Test cases score every version, and a malformed answer goes to human review.</p>
       <ul class="tags"><li>Python</li><li>FastAPI</li><li>Pydantic</li><li>Groq</li><li>BM25</li><li>Streamlit</li></ul></div>
     </article>
-    <article id="strix" class="tilt">
+    <span class="at" id="strix"></span><article>
       <div class="demo bars" aria-hidden="true">
         <div><span>Behaviour</span><i style="--w:35"></i><b>35%</b></div><div><span>Honeypot</span><i style="--w:30"></i><b>30%</b></div><div><span>Session</span><i style="--w:25"></i><b>25%</b></div><div><span>Network</span><i style="--w:10"></i><b>10%</b></div>
         <footer><span>Allow</span><span>Challenge</span><span class="hit">Block</span></footer>
@@ -173,6 +173,6 @@ try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&
 </div></section>
 </main>
 <dialog id="viewer" aria-labelledby="vt"><div><p id="vt"></p><button type="button" autofocus>Close</button></div><img alt=""></dialog>
-<script type="module" src="src/main.js?v=10"></script>
+<script type="module" src="src/main.js?v=11"></script>
 </body>
 </html>
