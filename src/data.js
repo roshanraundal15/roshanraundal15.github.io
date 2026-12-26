@@ -2,7 +2,7 @@
 export const featured = [
   { id:'gistly', name:'Gistly', note:'AI commit analysis with LangChain and RAG', tech:['Python','LangChain','RAG','FastAPI','Gemini API','FAISS','Redis','PostgreSQL','Docker','Pydantic'] },
   { id:'rag', name:'Multi-Agent RAG', note:'Ask a database in plain English', tech:['Python','Multi-agent systems','RAG','FastAPI','PostgreSQL','SQLAlchemy','Pydantic','scikit-learn','Groq'] },
-  { id:'bazaar', name:'Bazaar Bataye', note:'Runner Up, GDG Cloud Mumbai hackathon', tech:['Python','TypeScript','React','Tailwind CSS','Streamlit','Prophet','Gemini API','Vertex AI','OpenCV'] },
+  { id:'bazaar', name:'Bazaar Bataye', note:'Runner Up, GDG Cloud Mumbai hackathon', tech:['Python','TypeScript','React','Tailwind CSS','Streamlit','Prophet','Gemini API','OpenCV'] },
   { id:'support', name:'AI Support Operations', note:'LLM triage with its own evaluation suite', tech:['Python','LLM evaluation','FastAPI','Pydantic','Groq','Streamlit','BM25'] },
   { id:'strix', name:'Strix AI', note:'Finalist, HackUp', tech:['Python','JavaScript','Flask','React','MongoDB','scikit-learn','Isolation Forest'] }
 ];
