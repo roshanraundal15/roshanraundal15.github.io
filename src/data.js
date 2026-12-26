@@ -22,7 +22,7 @@ export const more = [
   { name:'HackNova', text:'Campus gate check that reads a QR code, a number plate and a face, in that order.', tech:['Python','YOLOv8','OpenCV','Tesseract OCR'] },
   { name:'Legal affidavit agent', text:'Drafts an affidavit from case facts, then checks its own output for errors.', tech:['Python','LLM evaluation','Groq','Streamlit'] },
   { name:'Insurance loss classifier', text:'Labels news as an insured loss only when the rules and the LLM agree. The rest goes to a person.', tech:['Python','Groq'] },
-  { name:'Zero-Trust Auto-Scaling', text:'Containers that scale with load, with isolated services and live monitoring.', tech:['Docker','Kubernetes','Prometheus','Grafana'] },
+  { name:'Zero-Trust Auto-Scaling', text:'Containers that scale with load, with isolated services and live monitoring.', tech:['Docker','Prometheus','Grafana'] },
   { name:'IPFS-QuickVault', text:'Team project for file sharing, with each file’s fingerprint stored on Ethereum.', tech:['JavaScript','React','Node.js','Express','Solidity','Ethereum','MySQL'] }
 ];
 
@@ -31,6 +31,6 @@ export const groups = [
   ['Vision and speech',['OpenCV','YOLOv8','Tesseract OCR','Whisper','Speech recognition','Sentiment analysis']],
   ['Backend',['Python','FastAPI','Flask','Django','Node.js','Express','Pydantic','SQLAlchemy','WebSockets','Pandas']],
   ['Data',['PostgreSQL','MySQL','MongoDB','SQLite']],
-  ['Cloud and infrastructure',['Docker','Kubernetes','Prometheus','Grafana','n8n']],
+  ['Cloud and infrastructure',['Docker','Prometheus','Grafana','n8n']],
   ['Frontend and web3',['TypeScript','JavaScript','React','Tailwind CSS','Streamlit','Solidity','Ethereum']]
 ];
